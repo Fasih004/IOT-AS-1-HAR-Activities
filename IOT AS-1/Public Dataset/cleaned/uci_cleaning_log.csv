@@ -1,0 +1,34 @@
+step,check,result
+1,train windows loaded,7352 windows x 128 samples x 6 channels
+1,test windows loaded,2947 windows x 128 samples x 6 channels
+1,activity_labels.txt matches label mapping,yes
+2,train: labels/subjects/windows same length,True
+2,train: missing values (NaN),0
+2,train: infinite values,0
+2,train: duplicated windows,0
+2,train: invalid labels,0
+2,test: labels/subjects/windows same length,True
+2,test: missing values (NaN),0
+2,test: infinite values,0
+2,test: duplicated windows,0
+2,test: invalid labels,0
+2,subjects in both train and test,0 (no leakage)
+2,subjects,"train 21, test 9"
+3,labels converted,"1-6 -> walking, walking_upstairs, walking_downstairs, sitting, standing, laying"
+4,train: values outside sensor range,"acc 0, gyro 0"
+4,train: acc range (g),-1.64 to 2.20
+4,train: gyro range (rad/s),-5.97 to 5.75
+4,train: windows removed,0
+4,test: values outside sensor range,"acc 0, gyro 0"
+4,test: acc range (g),-1.59 to 2.11
+4,test: gyro range (rad/s),-3.43 to 3.47
+4,test: windows removed,0
+5,windows - walking,"train 1226, test 496"
+5,windows - walking_upstairs,"train 1073, test 471"
+5,windows - walking_downstairs,"train 986, test 420"
+5,windows - sitting,"train 1286, test 491"
+5,windows - standing,"train 1374, test 532"
+5,windows - laying,"train 1407, test 537"
+6,train: features saved,7352 rows x 30 features
+6,test: features saved,2947 rows x 30 features
+7,columns identical to group dataset,True

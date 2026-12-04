@@ -1,0 +1,14 @@
+kNN - trained on UCI train - tested on UCI test
+
+                    precision    recall  f1-score   support
+
+           walking       0.67      0.86      0.75       496
+  walking_upstairs       0.82      0.68      0.75       471
+walking_downstairs       0.81      0.70      0.75       420
+           sitting       0.83      0.81      0.82       491
+          standing       0.84      0.85      0.84       532
+            laying       0.99      1.00      1.00       537
+
+          accuracy                           0.82      2947
+         macro avg       0.83      0.82      0.82      2947
+      weighted avg       0.83      0.82      0.82      2947

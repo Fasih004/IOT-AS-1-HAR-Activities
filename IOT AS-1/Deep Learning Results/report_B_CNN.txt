@@ -1,0 +1,14 @@
+CNN - trained on UCI train - tested on Our group
+
+                    precision    recall  f1-score   support
+
+           walking       0.00      0.00      0.00       444
+  walking_upstairs       0.34      0.99      0.50       442
+walking_downstairs       0.75      0.02      0.04       436
+           sitting       0.00      0.00      0.00       444
+          standing       0.99      1.00      0.99       444
+            laying       0.50      1.00      0.67       444
+
+          accuracy                           0.50      2654
+         macro avg       0.43      0.50      0.37      2654
+      weighted avg       0.43      0.50      0.37      2654

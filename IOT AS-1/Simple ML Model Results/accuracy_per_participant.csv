@@ -1,0 +1,49 @@
+experiment,model,participant,accuracy
+B (UCI only),Random Forest,P01,0.4985
+B (UCI only),Random Forest,P02,0.6581
+B (UCI only),Random Forest,P03,0.5631
+B (UCI only),Random Forest,P04,0.4505
+B (UCI only),SVM,P01,0.497
+B (UCI only),SVM,P02,0.5106
+B (UCI only),SVM,P03,0.506
+B (UCI only),SVM,P04,0.4625
+B (UCI only),kNN,P01,0.5889
+B (UCI only),kNN,P02,0.5805
+B (UCI only),kNN,P03,0.6186
+B (UCI only),kNN,P04,0.6336
+B (UCI only),Decision Tree,P01,0.5241
+B (UCI only),Decision Tree,P02,0.5486
+B (UCI only),Decision Tree,P03,0.464
+B (UCI only),Decision Tree,P04,0.3108
+C (trained on 3 of us),Random Forest,P01,0.7816
+C (trained on 3 of us),Random Forest,P02,0.9863
+C (trained on 3 of us),Random Forest,P03,0.991
+C (trained on 3 of us),Random Forest,P04,0.976
+C (trained on 3 of us),SVM,P01,0.9774
+C (trained on 3 of us),SVM,P02,0.9848
+C (trained on 3 of us),SVM,P03,0.9865
+C (trained on 3 of us),SVM,P04,0.9805
+C (trained on 3 of us),kNN,P01,0.9789
+C (trained on 3 of us),kNN,P02,0.9863
+C (trained on 3 of us),kNN,P03,0.9715
+C (trained on 3 of us),kNN,P04,0.9685
+C (trained on 3 of us),Decision Tree,P01,0.7048
+C (trained on 3 of us),Decision Tree,P02,0.9544
+C (trained on 3 of us),Decision Tree,P03,0.9715
+C (trained on 3 of us),Decision Tree,P04,0.8108
+D (trained on UCI + 3 of us),Random Forest,P01,0.8268
+D (trained on UCI + 3 of us),Random Forest,P02,0.9696
+D (trained on UCI + 3 of us),Random Forest,P03,0.982
+D (trained on UCI + 3 of us),Random Forest,P04,0.6997
+D (trained on UCI + 3 of us),SVM,P01,0.9352
+D (trained on UCI + 3 of us),SVM,P02,0.9802
+D (trained on UCI + 3 of us),SVM,P03,0.985
+D (trained on UCI + 3 of us),SVM,P04,0.982
+D (trained on UCI + 3 of us),kNN,P01,0.9759
+D (trained on UCI + 3 of us),kNN,P02,0.9833
+D (trained on UCI + 3 of us),kNN,P03,0.976
+D (trained on UCI + 3 of us),kNN,P04,0.9775
+D (trained on UCI + 3 of us),Decision Tree,P01,0.7937
+D (trained on UCI + 3 of us),Decision Tree,P02,0.8222
+D (trained on UCI + 3 of us),Decision Tree,P03,0.6982
+D (trained on UCI + 3 of us),Decision Tree,P04,0.5931

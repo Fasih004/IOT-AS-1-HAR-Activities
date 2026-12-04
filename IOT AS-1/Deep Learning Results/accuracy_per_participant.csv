@@ -1,0 +1,25 @@
+experiment,model,participant,accuracy
+B (UCI only),CNN,P01,0.494
+B (UCI only),CNN,P02,0.5061
+B (UCI only),CNN,P03,0.5135
+B (UCI only),CNN,P04,0.5
+B (UCI only),LSTM,P01,0.4925
+B (UCI only),LSTM,P02,0.5046
+B (UCI only),LSTM,P03,0.3393
+B (UCI only),LSTM,P04,0.3363
+C (trained on 3 of us),CNN,P01,0.8614
+C (trained on 3 of us),CNN,P02,0.9985
+C (trained on 3 of us),CNN,P03,0.988
+C (trained on 3 of us),CNN,P04,0.9895
+C (trained on 3 of us),LSTM,P01,0.7771
+C (trained on 3 of us),LSTM,P02,0.9924
+C (trained on 3 of us),LSTM,P03,0.991
+C (trained on 3 of us),LSTM,P04,0.8288
+D (trained on UCI + 3 of us),CNN,P01,0.9834
+D (trained on UCI + 3 of us),CNN,P02,1.0
+D (trained on UCI + 3 of us),CNN,P03,0.997
+D (trained on UCI + 3 of us),CNN,P04,0.9745
+D (trained on UCI + 3 of us),LSTM,P01,0.9864
+D (trained on UCI + 3 of us),LSTM,P02,0.9863
+D (trained on UCI + 3 of us),LSTM,P03,0.991
+D (trained on UCI + 3 of us),LSTM,P04,0.9805

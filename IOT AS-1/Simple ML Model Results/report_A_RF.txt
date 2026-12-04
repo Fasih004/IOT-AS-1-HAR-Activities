@@ -1,0 +1,14 @@
+Random Forest - trained on UCI train - tested on UCI test
+
+                    precision    recall  f1-score   support
+
+           walking       0.70      0.71      0.70       496
+  walking_upstairs       0.69      0.75      0.72       471
+walking_downstairs       0.87      0.77      0.82       420
+           sitting       0.90      0.83      0.86       491
+          standing       0.86      0.92      0.88       532
+            laying       1.00      1.00      1.00       537
+
+          accuracy                           0.83      2947
+         macro avg       0.84      0.83      0.83      2947
+      weighted avg       0.84      0.83      0.84      2947

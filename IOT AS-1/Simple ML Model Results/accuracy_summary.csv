@@ -1,0 +1,17 @@
+experiment,model,tested_on,accuracy,macro_F1,windows
+A,Random Forest,UCI test,0.8347,0.8312,2947
+B,Random Forest,Our group,0.5422,0.494,2654
+A,SVM,UCI test,0.8643,0.8608,2947
+B,SVM,Our group,0.494,0.3769,2654
+A,kNN,UCI test,0.8232,0.8178,2947
+B,kNN,Our group,0.6055,0.5372,2654
+A,Decision Tree,UCI test,0.7788,0.7744,2947
+B,Decision Tree,Our group,0.4616,0.4233,2654
+C,Random Forest,Our group (left-out person),0.9337,0.933,2654
+C,SVM,Our group (left-out person),0.9823,0.9823,2654
+C,kNN,Our group (left-out person),0.9763,0.9762,2654
+C,Decision Tree,Our group (left-out person),0.8602,0.8551,2654
+D,Random Forest,Our group (left-out person),0.8693,0.8675,2654
+D,SVM,Our group (left-out person),0.9706,0.9705,2654
+D,kNN,Our group (left-out person),0.9781,0.9781,2654
+D,Decision Tree,Our group (left-out person),0.7265,0.7221,2654
