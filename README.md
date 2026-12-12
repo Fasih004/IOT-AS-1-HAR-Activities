@@ -85,30 +85,6 @@ Full tables, per-person accuracy, classification reports and confusion matrices 
 
 ---
 
-## How to run
-
-Requirements: Python 3.9 or newer.
-
-```bash
-pip install numpy pandas scikit-learn matplotlib
-pip install torch            # deep learning script only
-```
-
-Run the ML script first, then the deep learning script. You can press Run in your editor or use the terminal:
-
-```bash
-python "Simple ML Models.py"
-python "Deep Learning Models.py"            # about 15 to 30 minutes on a laptop CPU
-python "Deep Learning Models.py" --quick    # fewer epochs, for a fast check
-```
-
-- The scripts look for their input files by name, starting in their own folder and then the folders above it, so they work whatever the repository layout.
-- Results are written to a folder next to the script. If Windows or OneDrive blocks creating it, the script prints a `NOTE:` and saves to `HAR_results` in your home folder instead.
-- The deep learning script builds the ML vs DL comparison chart if it finds the ML results.
-- Results use a fixed seed. Machine learning results should match across computers. Deep learning can differ very slightly between CPUs and PyTorch versions.
-
----
-
 ## Ethics and privacy
 
 - All participants are group members who agreed to take part.
